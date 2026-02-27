@@ -1,0 +1,62 @@
+/* Rating — styles */
+
+#rating.ratingWrap{margin-top:20px}
+
+.ratingCard{border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:18px;background:rgba(255,255,255,.92);box-shadow:0 16px 45px rgba(0,0,0,.10)}
+
+.ratingHead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px}
+.ratingTitle{font-weight:800;font-size:20px}
+.ratingTitleStar{color:rgba(245,179,1,1);display:inline-block;transform:translateY(-1px)}
+
+.ratingScore{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.ratingScoreValue{font-size:28px;font-weight:900;letter-spacing:-.02em}
+.ratingScoreMax{font-size:14px;opacity:.75}
+.ratingCount{font-size:13px;text-decoration:none}
+
+.ratingGrid{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;align-items:start}
+@media (max-width: 860px){.ratingGrid{grid-template-columns:1fr}}
+
+.ratingStars,.ratingStarsSmall{--rating:0;--percent:calc((var(--rating) / 5) * 100%);display:inline-block;position:relative;line-height:1}
+.ratingStars{font-size:22px;letter-spacing:3px;margin:6px 0 14px}
+.ratingStarsSmall{font-size:16px;letter-spacing:2px}
+.ratingStars::before,.ratingStarsSmall::before{content:"★★★★★";opacity:.25}
+.ratingStars::after,.ratingStarsSmall::after{content:"★★★★★";position:absolute;left:0;top:0;width:var(--percent);overflow:hidden;color:rgba(245,179,1,1)}
+
+.ratingDist{display:flex;flex-direction:column;gap:8px}
+.ratingDistRow{display:grid;grid-template-columns:18px 1fr 46px;gap:10px;align-items:center}
+.ratingDistLabel{font-size:13px;font-weight:800}
+.ratingDistCount{font-size:12px;opacity:.8;text-align:right}
+.ratingDistBar{height:8px;border-radius:999px;background:rgba(0,0,0,.08);overflow:hidden}
+.ratingDistBar span{display:block;height:100%;border-radius:999px;background:rgba(0,0,0,.65)}
+
+.ratingRight{display:flex;flex-direction:column;gap:12px}
+.ratingCritRow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ratingCritLabel{font-size:14px;font-weight:800;background:rgba(0,0,0,.05);padding:4px 8px;border-radius:8px}
+
+.ratingFormBlock{margin-top:18px;padding-top:14px;border-top:1px solid rgba(0,0,0,.08)}
+.ratingFormTitle{margin:0 0 10px;font-size:16px;font-weight:800}
+.ratingFormHint{margin:0 0 10px;font-size:13px;opacity:.82}
+
+.ratingField{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(0,0,0,.10)}
+.ratingField:last-child{border-bottom:none}
+.ratingFieldLabel{font-weight:800;font-size:14px}
+
+.starInput{display:inline-flex;flex-direction:row-reverse;gap:2px;user-select:none}
+.starInput input{position:absolute;opacity:0;pointer-events:none}
+.starInput label{cursor:pointer;font-size:22px;line-height:1;padding:0 2px;color:rgba(245,179,1,1);opacity:.35;transition:transform .05s ease, opacity .15s ease}
+.starInput label:hover{transform:translateY(-1px);opacity:1}
+.starInput label:hover ~ label{opacity:1}
+.starInput input:checked ~ label{opacity:1}
+
+.ratingComment{margin-top:12px}
+.ratingSubmit{margin-top:12px}
+
+.ratingComments{margin-top:18px}
+.ratingCommentItem{border:1px solid rgba(0,0,0,.08);border-radius:12px;padding:12px 14px;margin-top:10px;background:rgba(255,255,255,.85)}
+.ratingCommentMeta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.ratingCommentDate{font-size:12px;opacity:.8}
+.ratingCommentText{font-size:14px;line-height:1.5}
+.ratingName{margin:0 0 10px}
+
+.ratingLive{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.04)}
+.ratingLiveLabel{font-weight:800;font-size:13px;opacity:.85}

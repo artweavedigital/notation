@@ -1,0 +1,20 @@
+{
+  "Configuration du module": "Module settings",
+  "Évaluation": "Rating",
+  "Critères (1 par ligne)": "Criteria (one per line)",
+  "Nombre minimum d’avis pour afficher la note": "Minimum number of reviews to display the rating",
+  "Autoriser les commentaires": "Allow comments",
+  "Activer le captcha": "Enable captcha",
+  "Enregistrer": "Save",
+  "Réinitialiser les avis": "Reset reviews",
+  "Cette action efface tous les avis de cette page.": "This action deletes all reviews for this page.",
+  "Donnez votre avis": "Leave a review",
+  "Vous avez déjà laissé un avis pour cette page.": "You have already left a review for this page.",
+  "Merci pour votre avis.": "Thanks for your review.",
+  "Impossible d’enregistrer votre avis.": "Could not save your review.",
+  "Captcha incorrect": "Captcha is incorrect",
+  "Commentaires": "Comments",
+  "Aucun commentaire pour l’instant.": "No comments yet.",
+  "Avis": "Reviews",
+  "Pas assez d’avis": "Not enough reviews"
+}

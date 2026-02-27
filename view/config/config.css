@@ -1,0 +1,8 @@
+/* Rating — admin */
+
+.ratingAdminBox{border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:14px;background:rgba(255,255,255,.92);box-shadow:0 16px 45px rgba(0,0,0,.10)}
+.ratingAdminTitle{margin:0 0 10px;font-weight:900;font-size:18px}
+
+.ratingTable{width:100%;border-collapse:collapse}
+.ratingTable th,.ratingTable td{border-bottom:1px solid rgba(0,0,0,.08);padding:10px 8px;text-align:left;vertical-align:top}
+.ratingTable th{font-size:13px;opacity:.85}

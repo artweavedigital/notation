@@ -1,0 +1,20 @@
+/* Rating — moderation */
+
+.ratingAdminBox{border:1px solid rgba(0,0,0,.08);border-radius:14px;padding:14px;background:rgba(255,255,255,.92);box-shadow:0 16px 45px rgba(0,0,0,.10)}
+.ratingAdminTitle{margin:0 0 10px;font-weight:900;font-size:18px}
+
+.ratingTable{width:100%;border-collapse:collapse}
+.ratingTable th,.ratingTable td{border-bottom:1px solid rgba(0,0,0,.08);padding:10px 8px;text-align:left;vertical-align:top}
+.ratingTable th{font-size:13px;opacity:.85}
+
+.ratingStarsSmall{--rating:0;--percent:calc((var(--rating) / 5) * 100%);display:inline-block;position:relative;line-height:1;font-size:16px;letter-spacing:2px}
+.ratingStarsSmall::before{content:"★★★★★";opacity:.25}
+.ratingStarsSmall::after{content:"★★★★★";position:absolute;left:0;top:0;width:var(--percent);overflow:hidden;color:rgba(245,179,1,1)}
+
+.ratingBadge{display:inline-flex;align-items:center;gap:6px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:800}
+.ratingBadge--pending{background:rgba(245,179,1,.18);color:#7a5200}
+.ratingBadge--approved{background:rgba(22,163,74,.16);color:#0a5f2b}
+.ratingBadge--rejected{background:rgba(220,38,38,.14);color:#7a0a0a}
+
+.ratingActions{display:flex;flex-wrap:wrap;gap:8px}
+.ratingActions form{display:inline}
